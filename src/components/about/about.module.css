@@ -1,0 +1,46 @@
+.about_section {
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.about_section__content {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 30px;
+}
+
+.about_section__title {
+    font-size: 28px;
+}
+
+.about_section__text {
+    font-size: 18px;
+}
+
+.leftContent p {
+    font-size: 26px;
+}
+
+
+.buttonContactMe {
+    width: 190px;
+    height: 65px;
+    background-color: #5454D4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+}
+
+.buttonContactMe a {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-size: 22px;
+    display: flex;
+}
